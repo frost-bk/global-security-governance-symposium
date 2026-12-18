@@ -12,9 +12,9 @@
 
 ## 一、内容 / Contents
 
-开幕致辞、主旨发言与各主题论坛的中英双语记录。每份文稿按发言人分节，先「中文实录」，后「English Record」，逐段对应。
+开幕式、主旨发言、四个主题论坛与闭幕式的中英双语记录。每份文稿按发言人分节，先「中文实录」，后「English Record」，逐段对应。
 
-Bilingual records of the opening ceremony, keynote speeches and each thematic forum — arranged by speaker, the Chinese record first, followed by its English rendering, paragraph by paragraph.
+Bilingual records of the opening ceremony, keynote speeches, all four thematic forums and the closing ceremony — arranged by speaker, the Chinese record first, followed by its English rendering, paragraph by paragraph.
 
 | # | 文稿 / Document | 页数 Pages | 发言 Speakers | 下载 Download |
 | - | - | - | - | - |
@@ -22,6 +22,7 @@ Bilingual records of the opening ceremony, keynote speeches and each thematic fo
 | 02 | 第一主题　AI时代下的全球安全治理<br>Forum 1 · Global Security Governance in the AI Era | 23 | 6 | [Word](docs/第一主题%20AI时代下的全球安全治理%20Forum%201%20Global%20Security%20Governance%20in%20the%20AI%20Era.docx) |
 | 03 | 第二主题　迈向公正合理的人工智能全球治理<br>Forum 2 · Toward a Just and Reasonable Global AI Governance System | 26 | 5 | [Word](docs/第二主题%20迈向公正合理的人工智能全球治理%20Forum%202%20Toward%20a%20Just%20and%20Reasonable%20Global%20AI%20Governance%20System.docx) |
 | 04 | 第三主题　AI驱动下的共同繁荣<br>Forum 3 · AI-Driven Common Prosperity | 32 | 7 | [Word](docs/第三主题%20AI驱动下的共同繁荣%20Forum%203%20AI-Driven%20Common%20Prosperity.docx) |
+| 05 | 第四主题　AI治理与全球南方（含闭幕式）<br>Forum 4 · AI Governance and the Global South, with Closing Ceremony | 28 | 8 | [Word](docs/第四主题与闭幕式%20AI治理与全球南方%20Forum%204%20AI%20Governance%20and%20the%20Global%20South%20and%20Closing%20Ceremony.docx) |
 
 ---
 

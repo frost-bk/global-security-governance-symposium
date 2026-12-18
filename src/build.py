@@ -13,6 +13,8 @@ FILES = {
                "第二主题 迈向公正合理的人工智能全球治理 Forum 2 Toward a Just and Reasonable Global AI Governance System.docx"),
     "forum3": ("第三主题 AI驱动下的共同繁荣 Forum 3 AI-Driven Common Prosperity.docx",
                "第三主题 AI驱动下的共同繁荣 Forum 3 AI-Driven Common Prosperity.docx"),
+    "forum4": ("第四主题与闭幕式 AI治理与全球南方 Forum 4 AI Governance and the Global South and Closing Ceremony.docx",
+               "第四主题与闭幕式 AI治理与全球南方 Forum 4 AI Governance and the Global South and Closing Ceremony.docx"),
 }
 
 META = {
@@ -24,11 +26,13 @@ META = {
                    time="2026年12月18日 14:00—15:00", pages=26),
     "forum3": dict(cn="第三主题　AI驱动下的共同繁荣", en="Forum 3 · AI-Driven Common Prosperity",
                    time="2026年12月18日 15:15—17:00", pages=32),
+    "forum4": dict(cn="第四主题　AI治理与全球南方（含闭幕式）", en="Forum 4 · AI Governance and the Global South, with Closing Ceremony",
+                   time="2026年12月18日 16:35—18:05", pages=28),
 }
 
 docs = []
 files_js = {}
-for did in ["opening", "forum1", "forum2", "forum3"]:
+for did in ["opening", "forum1", "forum2", "forum3", "forum4"]:
     d = D[did]
     m = META[did]
     cnchars = 0
@@ -83,6 +87,7 @@ html = f"""<!DOCTYPE html>
       <a href="#/d/forum1" data-id="forum1">第一主题</a>
       <a href="#/d/forum2" data-id="forum2">第二主题</a>
       <a href="#/d/forum3" data-id="forum3">第三主题</a>
+      <a href="#/d/forum4" data-id="forum4">第四主题</a>
     </nav>
   </div>
 </header>
