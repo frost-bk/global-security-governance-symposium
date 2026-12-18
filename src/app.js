@@ -175,12 +175,22 @@ function docHTML(d) {
   </div>`;
 }
 
+const FILE_URLS = window.FILE_URLS || {};
+
 function download(id) {
   const f = FILES[id];
   if (!f) return;
   const a = document.createElement('a');
-  a.href = 'data:application/vnd.openxmlformats-officedocument.wordprocessingml.document;base64,' + f.b64;
-  a.download = f.name;
+  // 站点文件版：直接指向仓库里的 docx（WebView 里 data URI 常被拦截）
+  if (FILE_URLS[id]) {
+    a.href = FILE_URLS[id];
+    a.download = f.name;
+    a.target = '_blank';
+    a.rel = 'noopener';
+  } else {
+    a.href = 'data:application/vnd.openxmlformats-officedocument.wordprocessingml.document;base64,' + f.b64;
+    a.download = f.name;
+  }
   document.body.appendChild(a);
   a.click();
   a.remove();
