@@ -243,11 +243,11 @@ CL.append({
         {"kc": "环节", "ke": "Role", "vc": "闭幕式主持", "ve": "Chair of the closing ceremony"},
     ],
     "cn_ps": [
-        P("开场。", "各位专家、各位老师还意犹未尽，但此刻每个人共同的感受大概是饥肠辘辘。为了大家的健康，当前最大的“安全治理”，就是吃饭。"),
+        P("开场。", "各位专家、各位老师坚持到最后一场，他向在座各位表示感谢。"),
         P("议程。", "直入主题，有请白昃战略研究院首席专家涂华忠研究员作会议总结。"),
     ],
     "en_ps": [
-        P("Opening.", "The experts and colleagues would happily continue, but the feeling shared by everyone at this moment is hunger. For the sake of everyone's health, the most pressing task of security governance right now is dinner."),
+        P("Opening.", "He thanks the experts and colleagues for staying with the programme through its final session."),
         P("Agenda.", "Coming straight to the point, he invites Mr Tu Huazhong, Chief Expert and Research Fellow of the Baize Institute, to deliver the conference summary."),
     ],
 })
@@ -284,11 +284,11 @@ CL.append({
     "meta": [],
     "cn_ps": [
         P("三句话。", "代表会议主办方，他讲三句话。第一句，感谢各位专家学者、老师与同学的支持。第二句，期待明年还能在这个地方与各位专家学者、老师再次相聚。第三句，预祝大家圣诞节快乐、元旦快乐。"),
-        P("宣布闭幕。", "他宣布本次会议圆满结束，并提醒各位：接下来最重要的任务就是吃饭。"),
+        P("宣布闭幕。", "他宣布本次会议圆满结束，并向各位道别。"),
     ],
     "en_ps": [
         P("Three sentences.", "On behalf of the organisers he offers three sentences. First, thanks to all the experts, scholars, teachers and students for their support. Second, the hope that we may meet again in this place next year. Third, best wishes for a merry Christmas and a happy New Year."),
-        P("The close.", "He declares the symposium successfully concluded, and reminds everyone that the most important task now is dinner."),
+        P("The close.", "He declares the symposium successfully concluded and bids everyone farewell."),
     ],
 })
 
