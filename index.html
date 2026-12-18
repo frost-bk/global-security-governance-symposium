@@ -226,6 +226,11 @@ footer .fin{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;justify-c
   .qrblock img.qr{width:104px;height:104px;padding:4px}
 }
 
+
+.noticeBar{background:#FBF8F1;border-bottom:1px solid #E7E1D2;color:#4A4438;font-size:12.5px;line-height:1.65;padding:9px 22px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;justify-content:center;text-align:center}
+.noticeBar .nb-tag{background:#1F3864;color:#fff;font-size:11px;letter-spacing:.08em;padding:2px 9px;border-radius:3px;white-space:nowrap}
+.noticeBar .nb-en{color:#8A8272;font-size:11.5px;font-style:italic}
+@media (max-width:640px){.noticeBar{font-size:11.5px;padding:8px 14px}.noticeBar .nb-en{display:block;font-size:10.5px}}
 </style>
 </head>
 <body>
@@ -245,6 +250,12 @@ footer .fin{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;justify-c
     </nav>
   </div>
 </header>
+<div class="noticeBar">
+  <span class="nb-tag">内部参考</span>
+  <span class="nb-cn">本文档供各位专家学者复盘本次会议使用，仅供内部参考，不作大范围传播。</span>
+  <span class="nb-en">For internal reference only — not for wide circulation.</span>
+</div>
+
 <main id="app"></main>
 <footer>
   <div class="fin">
